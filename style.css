@@ -7,11 +7,17 @@
 }
 
 body {
-  height: 100vh;
+  min-height: 100vh;
   background: linear-gradient(135deg, #ff4d4d, #b30000);
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: center;
+  padding: 30px;
+}
+
+h1 {
+  color: white;
+  margin-bottom: 20px;
 }
 
 form {
@@ -24,14 +30,6 @@ form {
   flex-direction: column;
   gap: 12px;
   box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-}
-
-h1 {
-  position: absolute;
-  top: 40px;
-  color: white;
-  font-size: 28px;
-  text-align: center;
 }
 
 input, select {
@@ -52,10 +50,6 @@ input::placeholder {
 input:focus, select:focus {
   background: rgba(255,255,255,0.3);
   transform: scale(1.03);
-}
-
-select {
-  color: white;
 }
 
 select option {
@@ -81,12 +75,9 @@ button:hover {
 }
 
 #resultado {
-  position: absolute;
-  bottom: 20px;
-  width: 90%;
-  max-width: 400px;
+  margin-top: 30px;
+  width: 350px;
   color: white;
-  font-size: 14px;
 }
 
 #resultado p {
@@ -94,5 +85,4 @@ button:hover {
   padding: 10px;
   border-radius: 10px;
   margin-top: 8px;
-  backdrop-filter: blur(10px);
 }
