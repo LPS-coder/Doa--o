@@ -86,3 +86,26 @@ button:hover {
   border-radius: 10px;
   margin-top: 8px;
 }
+
+table {
+  margin-top: 15px;
+  border-collapse: collapse;
+  width: 350px;
+  background: rgba(255,255,255,0.1);
+  color: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background: rgba(0,0,0,0.3);
+}
+
+tr:nth-child(even) {
+  background: rgba(255,255,255,0.05);
+}
